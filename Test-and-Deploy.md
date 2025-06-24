@@ -1,5 +1,6 @@
 ## Build and local emulator
 ```
+cd functions/
 npm run serve
 ```
 
